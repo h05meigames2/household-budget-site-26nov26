@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dompet Keluarga — Anggaran Rumah Tangga</title>
+<meta name="description" content="Dompet Keluarga: anggaran rumah tangga Keluarga Arunika — dashboard, transaksi, anggaran, tujuan menabung, dan laporan bulanan. Semua data tersimpan di perangkat Anda.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d5c3f'/%3E%3Cpath d='M16 7l7 9-7 9-7-9z' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">◈</span>
+    <div>
+      <span class="brand-name">Dompet Keluarga</span>
+      <span class="brand-sub">Anggaran rumah tangga · Keluarga Arunika</span>
+    </div>
+  </div>
+  <nav aria-label="Navigasi utama">
+    <a href="#/dashboard">Dashboard</a>
+    <a href="#/transaksi">Transaksi</a>
+    <a href="#/anggaran">Anggaran</a>
+    <a href="#/tujuan">Tujuan</a>
+    <a href="#/laporan">Laporan</a>
+  </nav>
+  <label class="month-picker">Bulan
+    <select id="month-select" aria-label="Pilih bulan"></select>
+  </label>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<footer>
+  <p>Dompet Keluarga — situs anggaran statis, bekerja tanpa internet. Semua angka dihitung dari
+  data contoh Keluarga Arunika (November 2026) dan perubahan yang Anda simpan di perangkat ini
+  (localStorage). Tidak ada data yang dikirim ke mana pun.</p>
+  <p><button id="reset-btn" class="btn-mini">Reset data contoh</button></p>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
